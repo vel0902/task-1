@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<nmaprun scanner="nmap" args="nmap -sS 192.168.1.0/24" start="1691052000" version="7.93">
+<host>
+    <status state="up" />
+    <address addr="192.168.1.10" addrtype="ipv4"/>
+    <ports>
+        <port protocol="tcp" portid="22">
+            <state state="open"/>
+            <service name="ssh"/>
+        </port>
+        <port protocol="tcp" portid="80">
+            <state state="open"/>
+            <service name="http"/>
+        </port>
+        <port protocol="tcp" portid="443">
+            <state state="open"/>
+            <service name="https"/>
+        </port>
+    </ports>
+</host>
+</nmaprun>
